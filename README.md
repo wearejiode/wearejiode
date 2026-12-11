@@ -1,10 +1,17 @@
-# Hi, I’m Jacob Fahrnbach — Jiō / Jiode
+# Hi, I'm Jacob Fahrnbach — Jiō / Jiode
 
-I build web interfaces and practical software tools, with a particular interest in CSS, visual design, and making an idea understandable through its interface.
+I'm a **web developer, designer, and independent builder** behind [Jiode](https://jiode.one/). I build responsive websites, interfaces, and practical software tools, with a particular interest in CSS, visual design, and how an interface behaves.
 
-My hands-on work includes JavaScript, TypeScript, Angular, HTML/CSS, Cloudflare, and repository/build workflows. I also use AI-assisted development for implementation and iteration, alongside directing the work, adapting code, investigating behavior, and reviewing the result.
+**Open to web and product development roles, and to project work through Jiode.**
 
-I’m interested in engineering and product-focused opportunities where that combination can be useful.
+My hands-on work includes **JavaScript, TypeScript, Angular, HTML/CSS, Cloudflare**, and repository/build workflows. My workflow combines writing and adapting code with AI-assisted development, code review, debugging, and testing.
+
+## Work with me
+
+- **For teams:** I'm interested in a role where I can contribute coding, design, and practical problem solving.
+- **For clients:** Through Jiode, I offer custom websites, small web tools, and interface work.
+
+[Email me](mailto:love@jiode.one) · [LinkedIn](https://www.linkedin.com/in/fahrnbach/) · [Explore my work](https://jiode.one/projects/) · [Project studies](https://blog.jiode.one/)
 
 ## Selected work
 
@@ -18,7 +25,6 @@ From the notebook: [Syzygy / Sesame](https://blog.jiode.one/posts/syzygy-sesame-
 
 More work: [Jiode projects](https://jiode.one/projects/).
 
-## About and contact
+## About Jacob
 
-[About Jacob](https://jiode.one/jacob/) · [Learning and work timeline](https://jiode.one/jacob/#timeline) · [LinkedIn](https://www.linkedin.com/in/fahrnbach/)  
-[love@jiode.one](mailto:love@jiode.one)
+[About and timeline](https://jiode.one/jacob/#timeline) · [love@jiode.one](mailto:love@jiode.one)
